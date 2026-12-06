@@ -32,12 +32,12 @@ A step falls into one of three kinds.
 | | `pvcgen` alone | with a hint | gap |
 |---|---|---|---|
 | Structure (`NorthStar/Structure.lean`) | 13 | 2 | 0 |
-| One sample (`NorthStar/OneSample.lean`) | 11 | 0 | 0 |
+| One sample (`NorthStar/OneSample.lean`) | 12 | 0 | 0 |
 | Expectation (`NorthStar/Expectation.lean`) | 11 | 0 | 0 |
 | Calculation (`NorthStar/Calculation.lean`) | 1 | 0 | 4 |
 | Stateful oracle (`NorthStar/StatefulOracle.lean`) | 6 | 0 | 1 |
 | Game hop (`NorthStar/GameHop.lean`) | 4 | 0 | 0 |
-| Total | 46 | 2 | 5 |
+| Total | 47 | 2 | 5 |
 
 The two hints are the parity facts in the step conditions of two loops, whose invariants are
 given in core's form. The gaps come from a few causes, each described in the tier where it
